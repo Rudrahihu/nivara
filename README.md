@@ -87,4 +87,4 @@ Map data © OpenStreetMap contributors (ODbL). Weather data from Open-Meteo (CC 
 
 Rudra Pratap Singh, B.Tech CSE, University of Engineering & Management, Kolkata.
 
-Shradha Ojha, github.com/shradha-ojha
+Shradha Ojha, github.com/shradhaojha
